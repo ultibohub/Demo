@@ -22,6 +22,7 @@ program UltiboDemoRPi;
 {         1.0.13 - Update to include USBCDCEthernet driver for QEMU            }
 {         1.0.14 - Update to include ShellNetwork unit                         }
 {         1.0.15 - Update to include HIDTouch and HIDJoystick units            }
+{         1.0.16 - Update to FreePascal 3.2.4                                  }
 
 {$mode delphi} {Default to Delphi compatible syntax}
 {$H+}          {Default to AnsiString}
